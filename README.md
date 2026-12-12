@@ -541,6 +541,8 @@ _Some of the above papers also contain methods to detect tampered images generat
 
 图像中的**文本篡改检测**问题 (parts of)
 
+- [ ] Efficient Document Tampering Localization with Multi-Level Discrepancy Features and Unified DCT–Quantization Embedding (DiffNet) [![paper](https://img.shields.io/badge/ECCV_'26-ffc107)](https://doi.org/10.1007/978-3-032-37196-6_7) [![GitHub](https://img.shields.io/github/stars/Mohamed-Dhouib/DiffNet?style=flat)](https://github.com/Mohamed-Dhouib/DiffNet)
+- [ ] Leveraging Contrastive Learning for a Similarity-Guided Tampered Document Data Generation Pipeline (TDOC) [![paper](https://img.shields.io/badge/arXiv_'26-6c757d)](https://arxiv.org/abs/2602.17322) [![GitHub](https://img.shields.io/github/stars/Mohamed-Dhouib/TDOC?style=flat)](https://github.com/Mohamed-Dhouib/TDOC) [Dataset](https://huggingface.co/datasets/MohamedDhouib1/TDoc-2.8M)
 - [ ] DOCFORGE-BENCH: A Comprehensive Benchmark for Document Forgery Detection and Analysis [![paper](https://img.shields.io/badge/arXiv_'26-6c757d)](http://arxiv.org/abs/2603.01433) 
 - [ ] TextShield-R1: Reinforced Reasoning for Tampered Text Detection [![paper](https://img.shields.io/badge/AAAI_'26-dc3545)](https://arxiv.org/abs/2602.19828) [![GitHub](https://img.shields.io/github/stars/qcf-568/TextShield?style=flat)](https://github.com/qcf-568/TextShield) 
 - [ ] RealDTT: Towards a Comprehensive Real-World Dataset for Tampered Text Detection  [![paper](https://img.shields.io/badge/IJCV_'25-dc3545)](https://link.springer.com/article/10.1007/s11263-025-02515-2) [![GitHub](https://img.shields.io/github/stars/edmundhaohao/RealDTT?style=flat)](https://github.com/edmundhaohao/RealDTT)
